@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Cashier</title>
+		<link rel="stylesheet" href="styles.css">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	</head>
+	<body>
+		<main>
+			<section class="container">
+				<img src="https://cdn.freecodecamp.org/platform/universal/fcc_primary.svg">
+				<h1>Cash Register Project</h1>
+				<span id="change-due"></span>
+				<form action="#" class="form">
+					<label for="cash">Enter cash from customer:</label>
+					<input type="number" id="cash" name="cash">
+					<button id="purchase-btn" onclick="processInput()">Purchase</button>
+				</form>
+			</section>
+			<section class="boards">
+				<section id="total">Total: $</section>
+				<section class="two_boards">
+					<section class="board board-left">
+					<div>
+						<button>1</button>
+						<button>2</button>
+						<button>3</button>
+					</div>
+					<div>
+						<button>4</button>
+						<button>5</button>
+						<button>6</button>
+					</div>
+					<div>
+						<button>7</button>
+						<button>8</button>
+						<button>9</button>
+					</div>
+					</section>
+					<section class="board board-right">
+						<div id="board-right-screen">
+							<b>Change in drawer:</b><br>
+						</div>
+					</section>
+				</section>
+			</section>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>
